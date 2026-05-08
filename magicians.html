@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Singapore Magic Show</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#0d0d0d;
+      color:#fff;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1400&q=80');
+      background-size:cover;
+      background-position:center;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:60px;
+      margin-bottom:20px;
+      color:#ffd700;
+    }
+
+    .hero p{
+      font-size:22px;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 30px;
+      background:#ffd700;
+      color:#000;
+      text-decoration:none;
+      border-radius:30px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#fff;
+    }
+
+    section{
+      padding:80px 10%;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      color:#ffd700;
+      margin-bottom:40px;
+    }
+
+    .about{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:40px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:15px;
+    }
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#1a1a1a;
+      padding:30px;
+      border-radius:15px;
+      text-align:center;
+      transition:0.3s;
+      border:1px solid #333;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      border-color:#ffd700;
+    }
+
+    .card h3{
+      color:#ffd700;
+      margin-bottom:15px;
+    }
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .gallery img{
+      width:100%;
+      border-radius:15px;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .contact{
+      text-align:center;
+      background:#111;
+      border-radius:20px;
+      padding:50px;
+    }
+
+    .contact p{
+      margin:15px 0;
+      font-size:18px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#000;
+      color:#aaa;
+    }
+
+    @media(max-width:768px){
+      .hero h1{
+        font-size:40px;
+      }
+
+      .hero p{
+        font-size:18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>Magic Moments Singapore</h1>
+      <p>Professional Magicians for Corporate Events, Weddings & Private Parties</p>
+      <a href="#contact" class="btn">Book a Show</a>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="section-title">About Us</h2>
+
+    <div class="about">
+      <img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=900&q=80" alt="Magician">
+
+      <div>
+        <p>
+          Welcome to Magic Moments Singapore — delivering unforgettable magic
+          performances across Singapore. From close-up magic and stage illusions
+          to interactive entertainment, our magicians create exciting experiences
+          for audiences of all ages.
+        </p>
+
+        <br>
+
+        <p>
+          Whether you're hosting a corporate gala, birthday party, wedding, or
+          private event, we bring mystery, fun, and world-class entertainment
+          to every performance.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Our Magic Services</h2>
+
+    <div class="services">
+
+      <div class="card">
+        <h3>Corporate Magic</h3>
+        <p>Interactive performances for company events, launches, and dinners.</p>
+      </div>
+
+      <div class="card">
+        <h3>Wedding Entertainment</h3>
+        <p>Make your wedding memorable with elegant close-up magic shows.</p>
+      </div>
+
+      <div class="card">
+        <h3>Birthday Parties</h3>
+        <p>Fun and engaging magic entertainment for kids and family events.</p>
+      </div>
+
+      <div class="card">
+        <h3>Stage Illusions</h3>
+        <p>Large-scale magical performances with lights, effects, and surprises.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Magic Gallery</h2>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="Magic Show">
+
+      <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=900&q=80" alt="Magician Performance">
+
+      <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80" alt="Audience">
+
+      <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80" alt="Event Magic">
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2 class="section-title">Contact Our Magicians</h2>
+
+      <p>📍 Singapore</p>
+      <p>📞 +65 1234 5678</p>
+      <p>📧 magicshow@example.com</p>
+      <p>🌐 www.magicmoments.sg</p>
+
+      <br>
+
+      <a href="#" class="btn">Enquire Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Magic Moments Singapore. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
